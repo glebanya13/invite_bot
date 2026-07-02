@@ -1,0 +1,29 @@
+# Виртуальное окружение
+.venv/
+venv/
+env/
+
+# Сессии и конфиг (чувствительные данные)
+sessions/
+*.session
+config.json
+
+# Логи и прогресс
+logs/
+progress/
+
+# Выгрузки
+*.xlsx
+
+# IDE / локальные настройки
+.claude/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Системные
+.DS_Store
+*.log
